@@ -1,0 +1,4 @@
+# Kurye Defteri
+Mobil uyumlu, statik PWA. Kurulum veya paket bağımlılığı yok. GitHub reposunun köküne dosyaları yükle, Vercel'de New Project → repo → Framework Preset: Other → Deploy. Build Command ve Output Directory override kapalı kalabilir.
+
+Kayıtlar localStorage'da tutulur; cihazlar arası senkronizasyon yoktur. Ayarlar'dan JSON yedeği indir/yükle. İlk açılışta kayıt yoktur; varsa kişisel JSON yedeğini Ayarlar bölümünden yükle. Kişisel yedeği GitHub reposuna yükleme. Harcanabilir bakiye, başlangıç parası + net tahsilat - giderler - işletmeye ait fazla tahsilat şeklinde hesaplanır. Aynı tarihe ikinci kayıt mevcut çalışma kaydını günceller. Safari'de Paylaş → Ana Ekrana Ekle.
